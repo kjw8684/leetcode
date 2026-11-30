@@ -112,6 +112,7 @@
 | [1352-product-of-the-last-k-numbers](https://github.com/Joo-ProtoType/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1353-find-resultant-array-after-removing-anagrams](https://github.com/Joo-ProtoType/leetcode/tree/master/1353-find-resultant-array-after-removing-anagrams) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/Joo-ProtoType/leetcode/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
+| [1357-apply-discount-every-n-orders](https://github.com/Joo-ProtoType/leetcode/tree/master/1357-apply-discount-every-n-orders) |
 | [1364-tuple-with-same-product](https://github.com/Joo-ProtoType/leetcode/tree/master/1364-tuple-with-same-product) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Joo-ProtoType/leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1386-cinema-seat-allocation](https://github.com/Joo-ProtoType/leetcode/tree/master/1386-cinema-seat-allocation) |
@@ -608,6 +609,7 @@
 | [1331-rank-transform-of-an-array](https://github.com/Joo-ProtoType/leetcode/tree/master/1331-rank-transform-of-an-array) |
 | [1345-jump-game-iv](https://github.com/Joo-ProtoType/leetcode/tree/master/1345-jump-game-iv) |
 | [1353-find-resultant-array-after-removing-anagrams](https://github.com/Joo-ProtoType/leetcode/tree/master/1353-find-resultant-array-after-removing-anagrams) |
+| [1357-apply-discount-every-n-orders](https://github.com/Joo-ProtoType/leetcode/tree/master/1357-apply-discount-every-n-orders) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Joo-ProtoType/leetcode/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1364-tuple-with-same-product](https://github.com/Joo-ProtoType/leetcode/tree/master/1364-tuple-with-same-product) |
 | [1386-cinema-seat-allocation](https://github.com/Joo-ProtoType/leetcode/tree/master/1386-cinema-seat-allocation) |
@@ -2502,6 +2504,7 @@
 | [0789-kth-largest-element-in-a-stream](https://github.com/Joo-ProtoType/leetcode/tree/master/0789-kth-largest-element-in-a-stream) |
 | [0859-design-circular-deque](https://github.com/Joo-ProtoType/leetcode/tree/master/0859-design-circular-deque) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Joo-ProtoType/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
+| [1357-apply-discount-every-n-orders](https://github.com/Joo-ProtoType/leetcode/tree/master/1357-apply-discount-every-n-orders) |
 | [1387-find-elements-in-a-contaminated-binary-tree](https://github.com/Joo-ProtoType/leetcode/tree/master/1387-find-elements-in-a-contaminated-binary-tree) |
 | [1477-product-of-the-last-k-numbers](https://github.com/Joo-ProtoType/leetcode/tree/master/1477-product-of-the-last-k-numbers) |
 | [1497-design-a-stack-with-increment-operation](https://github.com/Joo-ProtoType/leetcode/tree/master/1497-design-a-stack-with-increment-operation) |
