@@ -87,6 +87,7 @@
 | [1147-flip-columns-for-maximum-number-of-equal-rows](https://github.com/Joo-ProtoType/leetcode/tree/master/1147-flip-columns-for-maximum-number-of-equal-rows) |
 | [1196-filling-bookcase-shelves](https://github.com/Joo-ProtoType/leetcode/tree/master/1196-filling-bookcase-shelves) |
 | [1200-minimum-absolute-difference](https://github.com/Joo-ProtoType/leetcode/tree/master/1200-minimum-absolute-difference) |
+| [1202-smallest-string-with-swaps](https://github.com/Joo-ProtoType/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1207-delete-nodes-and-return-forest](https://github.com/Joo-ProtoType/leetcode/tree/master/1207-delete-nodes-and-return-forest) |
 | [1227-number-of-equivalent-domino-pairs](https://github.com/Joo-ProtoType/leetcode/tree/master/1227-number-of-equivalent-domino-pairs) |
 | [1240-stone-game-ii](https://github.com/Joo-ProtoType/leetcode/tree/master/1240-stone-game-ii) |
@@ -601,6 +602,7 @@
 | [1147-flip-columns-for-maximum-number-of-equal-rows](https://github.com/Joo-ProtoType/leetcode/tree/master/1147-flip-columns-for-maximum-number-of-equal-rows) |
 | [1160-letter-tile-possibilities](https://github.com/Joo-ProtoType/leetcode/tree/master/1160-letter-tile-possibilities) |
 | [1189-maximum-number-of-balloons](https://github.com/Joo-ProtoType/leetcode/tree/master/1189-maximum-number-of-balloons) |
+| [1202-smallest-string-with-swaps](https://github.com/Joo-ProtoType/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1207-delete-nodes-and-return-forest](https://github.com/Joo-ProtoType/leetcode/tree/master/1207-delete-nodes-and-return-forest) |
 | [1218-lowest-common-ancestor-of-deepest-leaves](https://github.com/Joo-ProtoType/leetcode/tree/master/1218-lowest-common-ancestor-of-deepest-leaves) |
 | [1227-number-of-equivalent-domino-pairs](https://github.com/Joo-ProtoType/leetcode/tree/master/1227-number-of-equivalent-domino-pairs) |
@@ -929,6 +931,7 @@
 | [1018-largest-perimeter-triangle](https://github.com/Joo-ProtoType/leetcode/tree/master/1018-largest-perimeter-triangle) |
 | [1096-brace-expansion-ii](https://github.com/Joo-ProtoType/leetcode/tree/master/1096-brace-expansion-ii) |
 | [1200-minimum-absolute-difference](https://github.com/Joo-ProtoType/leetcode/tree/master/1200-minimum-absolute-difference) |
+| [1202-smallest-string-with-swaps](https://github.com/Joo-ProtoType/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1256-rank-transform-of-an-array](https://github.com/Joo-ProtoType/leetcode/tree/master/1256-rank-transform-of-an-array) |
 | [1262-greatest-sum-divisible-by-three](https://github.com/Joo-ProtoType/leetcode/tree/master/1262-greatest-sum-divisible-by-three) |
 | [1288-remove-covered-intervals](https://github.com/Joo-ProtoType/leetcode/tree/master/1288-remove-covered-intervals) |
@@ -1529,6 +1532,7 @@
 | [1189-maximum-number-of-balloons](https://github.com/Joo-ProtoType/leetcode/tree/master/1189-maximum-number-of-balloons) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/Joo-ProtoType/leetcode/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1197-parsing-a-boolean-expression](https://github.com/Joo-ProtoType/leetcode/tree/master/1197-parsing-a-boolean-expression) |
+| [1202-smallest-string-with-swaps](https://github.com/Joo-ProtoType/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1264-maximum-number-of-words-you-can-type](https://github.com/Joo-ProtoType/leetcode/tree/master/1264-maximum-number-of-words-you-can-type) |
 | [1298-reverse-substrings-between-each-pair-of-parentheses](https://github.com/Joo-ProtoType/leetcode/tree/master/1298-reverse-substrings-between-each-pair-of-parentheses) |
 | [1302-delete-characters-to-make-fancy-string](https://github.com/Joo-ProtoType/leetcode/tree/master/1302-delete-characters-to-make-fancy-string) |
@@ -1837,6 +1841,7 @@
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/Joo-ProtoType/leetcode/tree/master/1022-sum-of-root-to-leaf-binary-numbers) |
 | [1093-recover-a-tree-from-preorder-traversal](https://github.com/Joo-ProtoType/leetcode/tree/master/1093-recover-a-tree-from-preorder-traversal) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/Joo-ProtoType/leetcode/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
+| [1202-smallest-string-with-swaps](https://github.com/Joo-ProtoType/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1207-delete-nodes-and-return-forest](https://github.com/Joo-ProtoType/leetcode/tree/master/1207-delete-nodes-and-return-forest) |
 | [1218-lowest-common-ancestor-of-deepest-leaves](https://github.com/Joo-ProtoType/leetcode/tree/master/1218-lowest-common-ancestor-of-deepest-leaves) |
 | [1254-number-of-closed-islands](https://github.com/Joo-ProtoType/leetcode/tree/master/1254-number-of-closed-islands) |
@@ -2357,6 +2362,7 @@
 | [0999-regions-cut-by-slashes](https://github.com/Joo-ProtoType/leetcode/tree/master/0999-regions-cut-by-slashes) |
 | [1096-brace-expansion-ii](https://github.com/Joo-ProtoType/leetcode/tree/master/1096-brace-expansion-ii) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/Joo-ProtoType/leetcode/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
+| [1202-smallest-string-with-swaps](https://github.com/Joo-ProtoType/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1218-lowest-common-ancestor-of-deepest-leaves](https://github.com/Joo-ProtoType/leetcode/tree/master/1218-lowest-common-ancestor-of-deepest-leaves) |
 | [1254-number-of-closed-islands](https://github.com/Joo-ProtoType/leetcode/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/Joo-ProtoType/leetcode/tree/master/1267-count-servers-that-communicate) |
@@ -2986,6 +2992,7 @@
 ## Union-Find
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Joo-ProtoType/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/Joo-ProtoType/leetcode/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/Joo-ProtoType/leetcode/tree/master/1267-count-servers-that-communicate) |
 | [1391-check-if-there-is-a-valid-path-in-a-grid](https://github.com/Joo-ProtoType/leetcode/tree/master/1391-check-if-there-is-a-valid-path-in-a-grid) |
