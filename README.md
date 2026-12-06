@@ -230,6 +230,7 @@
 | [2089-maximum-matrix-sum](https://github.com/Joo-ProtoType/leetcode/tree/master/2089-maximum-matrix-sum) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Joo-ProtoType/leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Joo-ProtoType/leetcode/tree/master/2091-removing-minimum-and-maximum-from-array) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Joo-ProtoType/leetcode/tree/master/2097-valid-arrangement-of-pairs) |
 | [2107-find-unique-binary-string](https://github.com/Joo-ProtoType/leetcode/tree/master/2107-find-unique-binary-string) |
 | [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/Joo-ProtoType/leetcode/tree/master/2110-number-of-smooth-descent-periods-of-a-stock) |
 | [2126-destroying-asteroids](https://github.com/Joo-ProtoType/leetcode/tree/master/2126-destroying-asteroids) |
@@ -1869,6 +1870,7 @@
 | [1970-last-day-where-you-can-still-cross](https://github.com/Joo-ProtoType/leetcode/tree/master/1970-last-day-where-you-can-still-cross) |
 | [2035-count-sub-islands](https://github.com/Joo-ProtoType/leetcode/tree/master/2035-count-sub-islands) |
 | [2092-find-all-people-with-secret](https://github.com/Joo-ProtoType/leetcode/tree/master/2092-find-all-people-with-secret) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Joo-ProtoType/leetcode/tree/master/2097-valid-arrangement-of-pairs) |
 | [2201-valid-arrangement-of-pairs](https://github.com/Joo-ProtoType/leetcode/tree/master/2201-valid-arrangement-of-pairs) |
 | [2217-step-by-step-directions-from-a-binary-tree-node-to-another](https://github.com/Joo-ProtoType/leetcode/tree/master/2217-step-by-step-directions-from-a-binary-tree-node-to-another) |
 | [2246-maximum-employees-to-be-invited-to-a-meeting](https://github.com/Joo-ProtoType/leetcode/tree/master/2246-maximum-employees-to-be-invited-to-a-meeting) |
@@ -2925,6 +2927,7 @@
 ## Eulerian Circuit
 |  |
 | ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Joo-ProtoType/leetcode/tree/master/2097-valid-arrangement-of-pairs) |
 | [2201-valid-arrangement-of-pairs](https://github.com/Joo-ProtoType/leetcode/tree/master/2201-valid-arrangement-of-pairs) |
 ## Combinatorics
 |  |
@@ -2986,6 +2989,7 @@
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Joo-ProtoType/leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2076-process-restricted-friend-requests](https://github.com/Joo-ProtoType/leetcode/tree/master/2076-process-restricted-friend-requests) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Joo-ProtoType/leetcode/tree/master/2097-valid-arrangement-of-pairs) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/Joo-ProtoType/leetcode/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2685-count-the-number-of-complete-components](https://github.com/Joo-ProtoType/leetcode/tree/master/2685-count-the-number-of-complete-components) |
 | [2976-minimum-cost-to-convert-string-i](https://github.com/Joo-ProtoType/leetcode/tree/master/2976-minimum-cost-to-convert-string-i) |
@@ -3088,4 +3092,12 @@
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Joo-ProtoType/leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Joo-ProtoType/leetcode/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Joo-ProtoType/leetcode/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
