@@ -214,6 +214,7 @@
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Joo-ProtoType/leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [1980-find-unique-binary-string](https://github.com/Joo-ProtoType/leetcode/tree/master/1980-find-unique-binary-string) |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/Joo-ProtoType/leetcode/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
+| [1992-find-all-groups-of-farmland](https://github.com/Joo-ProtoType/leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [1993-sum-of-all-subset-xor-totals](https://github.com/Joo-ProtoType/leetcode/tree/master/1993-sum-of-all-subset-xor-totals) |
 | [1995-finding-pairs-with-a-certain-sum](https://github.com/Joo-ProtoType/leetcode/tree/master/1995-finding-pairs-with-a-certain-sum) |
 | [2006-find-the-student-that-will-replace-the-chalk](https://github.com/Joo-ProtoType/leetcode/tree/master/2006-find-the-student-that-will-replace-the-chalk) |
@@ -1885,6 +1886,7 @@
 | [1722-minimize-hamming-distance-after-swap-operations](https://github.com/Joo-ProtoType/leetcode/tree/master/1722-minimize-hamming-distance-after-swap-operations) |
 | [1747-lexicographically-smallest-string-after-applying-operations](https://github.com/Joo-ProtoType/leetcode/tree/master/1747-lexicographically-smallest-string-after-applying-operations) |
 | [1970-last-day-where-you-can-still-cross](https://github.com/Joo-ProtoType/leetcode/tree/master/1970-last-day-where-you-can-still-cross) |
+| [1992-find-all-groups-of-farmland](https://github.com/Joo-ProtoType/leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2035-count-sub-islands](https://github.com/Joo-ProtoType/leetcode/tree/master/2035-count-sub-islands) |
 | [2092-find-all-people-with-secret](https://github.com/Joo-ProtoType/leetcode/tree/master/2092-find-all-people-with-secret) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Joo-ProtoType/leetcode/tree/master/2097-valid-arrangement-of-pairs) |
@@ -1964,6 +1966,7 @@
 | [1970-last-day-where-you-can-still-cross](https://github.com/Joo-ProtoType/leetcode/tree/master/1970-last-day-where-you-can-still-cross) |
 | [1972-rotating-the-box](https://github.com/Joo-ProtoType/leetcode/tree/master/1972-rotating-the-box) |
 | [1975-maximum-matrix-sum](https://github.com/Joo-ProtoType/leetcode/tree/master/1975-maximum-matrix-sum) |
+| [1992-find-all-groups-of-farmland](https://github.com/Joo-ProtoType/leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2033-minimum-operations-to-make-a-uni-value-grid](https://github.com/Joo-ProtoType/leetcode/tree/master/2033-minimum-operations-to-make-a-uni-value-grid) |
 | [2035-count-sub-islands](https://github.com/Joo-ProtoType/leetcode/tree/master/2035-count-sub-islands) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Joo-ProtoType/leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -2410,6 +2413,7 @@
 | [1747-lexicographically-smallest-string-after-applying-operations](https://github.com/Joo-ProtoType/leetcode/tree/master/1747-lexicographically-smallest-string-after-applying-operations) |
 | [1876-map-of-highest-peak](https://github.com/Joo-ProtoType/leetcode/tree/master/1876-map-of-highest-peak) |
 | [1970-last-day-where-you-can-still-cross](https://github.com/Joo-ProtoType/leetcode/tree/master/1970-last-day-where-you-can-still-cross) |
+| [1992-find-all-groups-of-farmland](https://github.com/Joo-ProtoType/leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2035-count-sub-islands](https://github.com/Joo-ProtoType/leetcode/tree/master/2035-count-sub-islands) |
 | [2092-find-all-people-with-secret](https://github.com/Joo-ProtoType/leetcode/tree/master/2092-find-all-people-with-secret) |
 | [2171-second-minimum-time-to-reach-destination](https://github.com/Joo-ProtoType/leetcode/tree/master/2171-second-minimum-time-to-reach-destination) |
