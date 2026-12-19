@@ -207,6 +207,7 @@
 | [1927-maximum-ascending-subarray-sum](https://github.com/Joo-ProtoType/leetcode/tree/master/1927-maximum-ascending-subarray-sum) |
 | [1940-maximum-xor-for-each-query](https://github.com/Joo-ProtoType/leetcode/tree/master/1940-maximum-xor-for-each-query) |
 | [1951-find-the-winner-of-the-circular-game](https://github.com/Joo-ProtoType/leetcode/tree/master/1951-find-the-winner-of-the-circular-game) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Joo-ProtoType/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Joo-ProtoType/leetcode/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [1970-last-day-where-you-can-still-cross](https://github.com/Joo-ProtoType/leetcode/tree/master/1970-last-day-where-you-can-still-cross) |
 | [1972-rotating-the-box](https://github.com/Joo-ProtoType/leetcode/tree/master/1972-rotating-the-box) |
@@ -802,6 +803,7 @@
 | [1861-rotating-the-box](https://github.com/Joo-ProtoType/leetcode/tree/master/1861-rotating-the-box) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/Joo-ProtoType/leetcode/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [1923-sentence-similarity-iii](https://github.com/Joo-ProtoType/leetcode/tree/master/1923-sentence-similarity-iii) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Joo-ProtoType/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1972-rotating-the-box](https://github.com/Joo-ProtoType/leetcode/tree/master/1972-rotating-the-box) |
 | [2095-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/Joo-ProtoType/leetcode/tree/master/2095-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Joo-ProtoType/leetcode/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
@@ -1597,6 +1599,7 @@
 | [1915-check-if-one-string-swap-can-make-strings-equal](https://github.com/Joo-ProtoType/leetcode/tree/master/1915-check-if-one-string-swap-can-make-strings-equal) |
 | [1923-sentence-similarity-iii](https://github.com/Joo-ProtoType/leetcode/tree/master/1923-sentence-similarity-iii) |
 | [1927-sum-game](https://github.com/Joo-ProtoType/leetcode/tree/master/1927-sum-game) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Joo-ProtoType/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Joo-ProtoType/leetcode/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [1980-find-unique-binary-string](https://github.com/Joo-ProtoType/leetcode/tree/master/1980-find-unique-binary-string) |
 | [2021-remove-all-occurrences-of-a-substring](https://github.com/Joo-ProtoType/leetcode/tree/master/2021-remove-all-occurrences-of-a-substring) |
