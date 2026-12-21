@@ -1605,6 +1605,7 @@
 | [1980-find-unique-binary-string](https://github.com/Joo-ProtoType/leetcode/tree/master/1980-find-unique-binary-string) |
 | [2021-remove-all-occurrences-of-a-substring](https://github.com/Joo-ProtoType/leetcode/tree/master/2021-remove-all-occurrences-of-a-substring) |
 | [2059-unique-length-3-palindromic-subsequences](https://github.com/Joo-ProtoType/leetcode/tree/master/2059-unique-length-3-palindromic-subsequences) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Joo-ProtoType/leetcode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2075-decode-the-slanted-ciphertext](https://github.com/Joo-ProtoType/leetcode/tree/master/2075-decode-the-slanted-ciphertext) |
 | [2076-sum-of-digits-of-string-after-convert](https://github.com/Joo-ProtoType/leetcode/tree/master/2076-sum-of-digits-of-string-after-convert) |
 | [2079-delete-duplicate-folders-in-system](https://github.com/Joo-ProtoType/leetcode/tree/master/2079-delete-duplicate-folders-in-system) |
@@ -2294,6 +2295,7 @@
 | [1986-largest-color-value-in-a-directed-graph](https://github.com/Joo-ProtoType/leetcode/tree/master/1986-largest-color-value-in-a-directed-graph) |
 | [2028-the-earliest-and-latest-rounds-where-players-compete](https://github.com/Joo-ProtoType/leetcode/tree/master/2028-the-earliest-and-latest-rounds-where-players-compete) |
 | [2054-two-best-non-overlapping-events](https://github.com/Joo-ProtoType/leetcode/tree/master/2054-two-best-non-overlapping-events) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Joo-ProtoType/leetcode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2061-painting-a-grid-with-three-different-colors](https://github.com/Joo-ProtoType/leetcode/tree/master/2061-painting-a-grid-with-three-different-colors) |
 | [2067-maximum-number-of-points-with-cost](https://github.com/Joo-ProtoType/leetcode/tree/master/2067-maximum-number-of-points-with-cost) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Joo-ProtoType/leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
