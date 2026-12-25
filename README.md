@@ -1312,6 +1312,7 @@
 | [0628-maximum-product-of-three-numbers](https://github.com/Joo-ProtoType/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0650-2-keys-keyboard](https://github.com/Joo-ProtoType/leetcode/tree/master/0650-2-keys-keyboard) |
 | [0670-maximum-swap](https://github.com/Joo-ProtoType/leetcode/tree/master/0670-maximum-swap) |
+| [0672-bulb-switcher-ii](https://github.com/Joo-ProtoType/leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0679-24-game](https://github.com/Joo-ProtoType/leetcode/tree/master/0679-24-game) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/Joo-ProtoType/leetcode/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [0788-rotated-digits](https://github.com/Joo-ProtoType/leetcode/tree/master/0788-rotated-digits) |
@@ -1865,6 +1866,7 @@
 | [0386-lexicographical-numbers](https://github.com/Joo-ProtoType/leetcode/tree/master/0386-lexicographical-numbers) |
 | [0417-pacific-atlantic-water-flow](https://github.com/Joo-ProtoType/leetcode/tree/master/0417-pacific-atlantic-water-flow) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/Joo-ProtoType/leetcode/tree/master/0515-find-largest-value-in-each-tree-row) |
+| [0672-bulb-switcher-ii](https://github.com/Joo-ProtoType/leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0684-redundant-connection](https://github.com/Joo-ProtoType/leetcode/tree/master/0684-redundant-connection) |
 | [0776-n-ary-tree-postorder-traversal](https://github.com/Joo-ProtoType/leetcode/tree/master/0776-n-ary-tree-postorder-traversal) |
 | [0794-swim-in-rising-water](https://github.com/Joo-ProtoType/leetcode/tree/master/0794-swim-in-rising-water) |
@@ -2400,6 +2402,7 @@
 | [0407-trapping-rain-water-ii](https://github.com/Joo-ProtoType/leetcode/tree/master/0407-trapping-rain-water-ii) |
 | [0417-pacific-atlantic-water-flow](https://github.com/Joo-ProtoType/leetcode/tree/master/0417-pacific-atlantic-water-flow) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/Joo-ProtoType/leetcode/tree/master/0515-find-largest-value-in-each-tree-row) |
+| [0672-bulb-switcher-ii](https://github.com/Joo-ProtoType/leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0684-redundant-connection](https://github.com/Joo-ProtoType/leetcode/tree/master/0684-redundant-connection) |
 | [0787-sliding-puzzle](https://github.com/Joo-ProtoType/leetcode/tree/master/0787-sliding-puzzle) |
 | [0794-swim-in-rising-water](https://github.com/Joo-ProtoType/leetcode/tree/master/0794-swim-in-rising-water) |
@@ -2719,6 +2722,7 @@
 | [0342-power-of-four](https://github.com/Joo-ProtoType/leetcode/tree/master/0342-power-of-four) |
 | [0401-binary-watch](https://github.com/Joo-ProtoType/leetcode/tree/master/0401-binary-watch) |
 | [0476-number-complement](https://github.com/Joo-ProtoType/leetcode/tree/master/0476-number-complement) |
+| [0672-bulb-switcher-ii](https://github.com/Joo-ProtoType/leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0693-binary-number-with-alternating-bits](https://github.com/Joo-ProtoType/leetcode/tree/master/0693-binary-number-with-alternating-bits) |
 | [0756-pyramid-transition-matrix](https://github.com/Joo-ProtoType/leetcode/tree/master/0756-pyramid-transition-matrix) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/Joo-ProtoType/leetcode/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
