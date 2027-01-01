@@ -851,6 +851,7 @@
 | [0033-search-in-rotated-sorted-array](https://github.com/Joo-ProtoType/leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Joo-ProtoType/leetcode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/Joo-ProtoType/leetcode/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
+| [0278-first-bad-version](https://github.com/Joo-ProtoType/leetcode/tree/master/0278-first-bad-version) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Joo-ProtoType/leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0611-valid-triangle-number](https://github.com/Joo-ProtoType/leetcode/tree/master/0611-valid-triangle-number) |
 | [0719-find-k-th-smallest-pair-distance](https://github.com/Joo-ProtoType/leetcode/tree/master/0719-find-k-th-smallest-pair-distance) |
@@ -3174,4 +3175,8 @@
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Joo-ProtoType/leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Joo-ProtoType/leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
